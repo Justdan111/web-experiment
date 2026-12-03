@@ -85,7 +85,10 @@ const entries: Omit<Experiment, "repo">[] = [
     year: 2026,
     status: "source",
     folder: "makko",
-    media: {},
+    media: {
+      video: "/videos/makko.mp4",
+      poster: "/posters/makko.webp",
+    },
     notes: [
       {
         heading: "What it is",
