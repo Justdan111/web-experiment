@@ -52,6 +52,7 @@ const WORDS = [
   "fourteen",
   "fifteen",
   "sixteen",
+  "seventeen",
 ];
 const { platform } = countsFor(experiments);
 const spell = (n: number) => WORDS[n] ?? String(n);
