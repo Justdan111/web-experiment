@@ -75,6 +75,32 @@ const cloneDir = (repo: string) => repo.slice(repo.lastIndexOf("/") + 1);
 
 const entries: Omit<Experiment, "repo">[] = [
   {
+    slug: "isla",
+    title: "Isla",
+    blurb:
+      "A hotel and travel booking app you swipe your way into. Drag the blue disc along a glass track, then go from a photo card to a confirmed stay without leaving the flow.",
+    platform: "mobile",
+    category: "Full flows",
+    tags: ["Expo Router", "Reanimated", "Gesture Handler", "Expo 58"],
+    year: 2026,
+    status: "source",
+    folder: "isla",
+    media: {
+      video: "/videos/isla.mp4",
+      poster: "/posters/isla.webp",
+    },
+    notes: [
+      {
+        heading: "What it is",
+        body: "Hotels, places and flights under a floating frosted tab bar. Open a stay, pick a date range on the calendar, set guests, room and payment, and the price breakdown follows along to a confirmation that lands in Bookings. Around that sit search and filters, saved favourites, cancellations, and hotel chats that answer back.",
+      },
+      {
+        heading: "How it's built",
+        body: "Expo Router, with the transition chosen by what a screen is: listings rise into place, checkout comes up from below, overlays fade. One reducer holds every booking, favourite and message. Each photo is measured ahead of time for how dark a scrim white text needs over it, so captions stay readable on sand, sky or sea.",
+      },
+    ],
+  },
+  {
     slug: "makko",
     title: "makko",
     blurb:

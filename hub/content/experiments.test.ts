@@ -2,8 +2,8 @@ import { describe, expect, it } from "vitest";
 import { CATEGORIES, countsFor, experiments } from "./experiments";
 
 describe("experiments", () => {
-  it("has sixteen", () => {
-    expect(experiments).toHaveLength(16);
+  it("has seventeen", () => {
+    expect(experiments).toHaveLength(17);
   });
 
   it("gives every experiment a unique slug", () => {
@@ -37,9 +37,9 @@ describe("experiments", () => {
     }
   });
 
-  it("splits thirteen mobile and three web", () => {
+  it("splits fourteen mobile and three web", () => {
     const { platform } = countsFor(experiments);
-    expect(platform).toEqual({ mobile: 13, web: 3 });
+    expect(platform).toEqual({ mobile: 14, web: 3 });
   });
 
   it("counts every experiment into exactly one known category", () => {
